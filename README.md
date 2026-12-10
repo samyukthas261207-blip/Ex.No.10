@@ -374,6 +374,3 @@ Thus, the AquaSentinel project demonstrates the application of Prompt Engineerin
 
 ---
 
-**PROJECT NAME: AQUASENTINEL – AI-POWERED URBAN FLOOD PREVENTION ASSISTANT**
-
-*Using Prompt Engineering to support smarter environmental monitoring and safer urban communities.*
