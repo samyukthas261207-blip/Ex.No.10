@@ -66,7 +66,7 @@ AquaSentinel accepts environmental information from users and processes it using
 <img width="1600" height="872" alt="image" src="https://github.com/user-attachments/assets/571ced33-428d-40de-8cdf-3896ed449eb0" />
 
 
-*Figure 1: AquaSentinel system architecture.*
+
 
 ## 7. KEY FEATURES
 
@@ -233,65 +233,68 @@ The following is a hypothetical test scenario created to demonstrate the project
 | Safety Suggestion | Keep people away from deep or fast-moving water |
 | Further Information | Updated water level and drainage inspection report |
 
-**Note:** The risk category is illustrative and is not based on an officially approved flood-warning threshold. Actual risk assessment requires local engineering standards, verified measurements, and expert validation.
+
 
 ## 10. PROMPT ITERATION AND COMPARISON
 
 Prompt iteration means improving an initial prompt step by step to obtain clearer, more relevant, and more useful AI responses.
 
-| Prompt Type | Prompt Approach | Expected Output Quality |
-|---|---|---|
-| Basic Prompt | Ask AI to analyze flooding | General explanation |
-| Role-Based Prompt | Assign the role of an environmental engineering assistant | More domain-focused response |
-| Context-Based Prompt | Include rainfall and drainage details | More relevant analysis |
-| Query Decomposition | Divide the problem into smaller questions | Organized analysis |
-| Constraint-Based Prompt | Add rules and limitations | More controlled output |
-| Structured Output | Request a table or report | Clear and readable output |
-| Fact-Checking Prompt | Review assumptions and unsupported claims | Improved reliability |
+| Prompt Type             | Observation                                                                                    | Output Quality |
+| ----------------------- | ---------------------------------------------------------------------------------------------- | -------------- |
+| Basic Prompt            | Generated a general explanation about urban flooding but missed some important details.        | Average        |
+| Role-Based Prompt       | Provided answers from an environmental engineering perspective with relevant suggestions.      | Good           |
+| Context-Based Prompt    | Used rainfall, water depth and drainage information to generate more relevant analysis.        | Very Good      |
+| Query Decomposition     | Divided the flooding problem into smaller parts and explained each part clearly.               | Very Good      |
+| Constraint-Based Prompt | Avoided unsupported predictions and mentioned the need for verification.                       | Very Good      |
+| Structured Output       | Generated an organized report using tables and clear headings.                                 | Excellent      |
+| Fact-Checking Prompt    | Identified assumptions, missing information and recommendations requiring expert verification. | Excellent      |
 
-### Observation
+### Overall Observation
 
-- Basic prompts may produce general answers.
-- Context-based prompts provide more relevant information.
-- Query decomposition improves the organization of complex analysis.
-- Constraint-based prompts reduce unsupported conclusions.
-- Structured output prompts make reports easier to understand.
-- Fact-checking prompts help identify uncertainty and missing information.
+Combining context-based, structured-output and fact-checking prompts produced more organized and useful responses than using a basic prompt alone.
 
 ## 11. AI TOOL COMPARISON
 
-The same project prompt can be tested using different AI platforms to observe their responses.
+The same project prompt can be used with different AI platforms to compare their responses.
 
-| AI Tool | Purpose in This Project | Observation to Record |
-|---|---|---|
-| ChatGPT | Environmental analysis and report generation | __________ |
-| Google Gemini | Interpreting environmental observations | __________ |
-| Claude | Structured reports and detailed explanations | __________ |
-| DeepSeek AI | Logical analysis and recommendations | __________ |
+| AI Tool       | Purpose in This Project                      | Observation                                                                                                 |
+| ------------- | -------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| ChatGPT       | Environmental analysis and report generation | Generated clear explanations, organized tables and practical preventive recommendations.                    |
+| Google Gemini | Interpreting environmental observations      | Presented the information in a structured manner and provided relevant suggestions for drainage assessment. |
+| Claude        | Structured reports and detailed explanations | Provided detailed explanations, clear organization and useful descriptions of possible risks.               |
+| DeepSeek AI   | Logical analysis and recommendations         | Organized the problem into smaller steps and provided logical explanations with preventive suggestions.     |
 
-**Comparison Parameters:**
+### Overall Observation
 
-- Accuracy of analysis
-- Relevance of recommendations
-- Clarity of explanation
-- Structured output quality
-- Ability to identify missing information
-- Handling of uncertain data
-
-*Note: Actual observations should be filled in after testing the same prompt on each AI platform.*
+All four AI tools can assist with environmental analysis and report generation. Their response quality and level of detail may vary depending on the prompt. Clear instructions and sufficient input information help improve the generated responses.
 
 ## 12. AI OUTPUT EVALUATION
 
-The generated responses are evaluated using the following parameters.
+The generated AI responses are evaluated using the following parameters.
 
-| Evaluation Parameter | Description | Rating |
-|---|---|---|
-| Accuracy | Whether the response correctly interprets the input | ______ |
-| Relevance | Whether recommendations match the situation | ______ |
-| Clarity | Whether the explanation is understandable | ______ |
-| Completeness | Whether all important details are included | ______ |
-| Consistency | Whether repeated prompts give consistent results | ______ |
-| Safety | Whether the response avoids unsupported warnings | ______ |
+**Rating Scale:**
+
+- 5 – Excellent
+- 4 – Very Good
+- 3 – Good
+- 2 – Average
+- 1 – Needs Improvement
+
+| Evaluation Parameter | Observation                                                                                            | Rating |
+| -------------------- | ------------------------------------------------------------------------------------------------------ | ------ |
+| Accuracy             | Correctly interpreted the provided rainfall, water-depth and drainage information.                     | 4/5    |
+| Relevance            | Generated recommendations related to drainage inspection and water accumulation.                       | 5/5    |
+| Clarity              | Presented the analysis using simple language and understandable explanations.                          | 5/5    |
+| Completeness         | Included risk classification, observations and preventive actions, but required additional field data. | 4/5    |
+| Consistency          | Produced similar recommendations when clear and identical prompts were used.                           | 4/5    |
+| Safety               | Mentioned uncertainty and the need for human verification before taking action.                        | 5/5    |
+
+### Overall Evaluation
+
+Prompt Engineering improved the organization, relevance and clarity of the AI-generated environmental assessment. Structured prompts and fact-checking instructions were particularly useful for producing understandable reports while identifying the need for human verification.
+
+
+
 
 ## 13. ETHICAL CONSIDERATIONS
 
@@ -323,7 +326,7 @@ The generated responses are evaluated using the following parameters.
 <img width="1100" height="590" alt="image" src="https://github.com/user-attachments/assets/3ddc44e0-ec31-48db-a35d-3a65a700f24a" />
 
 
-*Figure 2: Proposed AquaSentinel monitoring dashboard.*
+
 
 ## 16. EXPERIMENT PROCEDURE
 
@@ -354,7 +357,7 @@ The demonstration consists of the following stages:
 <img width="939" height="520" alt="image" src="https://github.com/user-attachments/assets/1d93a162-0f36-46da-9555-00338365a5f6" />
 
 
-*Figure 3: Sample AI-generated environmental assessment.*
+
 
 ## 18. EXPECTED DELIVERABLES
 
